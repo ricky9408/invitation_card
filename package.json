@@ -35,7 +35,7 @@
     "esbuild": "0.28.1",
     "lefthook": "2.1.9",
     "typescript": "6.0.3",
-    "vite": "8.2.4",
+    "vite": "8.2.6",
     "wrangler": "4.153.0"
   }
 }
